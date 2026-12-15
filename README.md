@@ -377,3 +377,4 @@ The contract suite is 11 tests. The verifier suite covers a matching result, a m
 - **MetaMask transactions fail after restarting the Hardhat node** — the local chain resets on restart but MetaMask caches account nonces. Go to MetaMask Settings → Advanced → Clear activity tab data for that account.
 - **"invalid BytesLike value" from the backend** — `BACKEND_PRIVATE_KEY` in `backend/.env` is malformed (must be exactly 64 hex characters, with or without the `0x` prefix).
 - **"Rust verifier not found"** — build it with `cargo build --release --manifest-path verifier/Cargo.toml`, or set `VERIFIER_BIN` in `backend/.env` to the executable path.
+# ComputeMarketplace_demo_assignment
