@@ -378,3 +378,4 @@ The contract suite is 11 tests. The verifier suite covers a matching result, a m
 - **"invalid BytesLike value" from the backend** — `BACKEND_PRIVATE_KEY` in `backend/.env` is malformed (must be exactly 64 hex characters, with or without the `0x` prefix).
 - **"Rust verifier not found"** — build it with `cargo build --release --manifest-path verifier/Cargo.toml`, or set `VERIFIER_BIN` in `backend/.env` to the executable path.
 # ComputeMarketplace_demo_assignment
+# ComputeMarketplace_demo_assignment
